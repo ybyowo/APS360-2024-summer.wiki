@@ -7,6 +7,7 @@ Attendee: Bora, Boyang, Erin, Yanchi
 
 ### Action Items
 * Convert to latex
+* Next meeting time: June 4, 8 pm
   
 
 ## May 30
@@ -22,3 +23,4 @@ Attendee: Bora, Boyang, Erin, Yanchi
 
 ### Action Items
 * Project proposal draft
+* Next meeting time: June 2, 6 pm
