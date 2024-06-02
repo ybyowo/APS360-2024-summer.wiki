@@ -16,6 +16,10 @@ Bora, Boyang, Erin, Yanchi
 ### Notes
 * Automated License Plate Recognition (APLR) Project
 * Task distribution
+  * Part 1, 2 -- Erin
+  * Part 3, 6 -- Bora
+  * Part 4, 5 -- Boyang
+  * Park 7, 8, 9 --Yanchi
 * Internal Deadline: June 4
 
 ### Action Items
