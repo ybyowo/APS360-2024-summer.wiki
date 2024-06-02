@@ -7,7 +7,7 @@ Bora, Boyang, Erin, Yanchi
 * Reviewed project proposal draft as a team
 
 ### Action Items
-* Finish project proposal
+* Convert to latex
   
 
 ## May 30
@@ -19,7 +19,7 @@ Bora, Boyang, Erin, Yanchi
   * Part 1, 2 -- Erin
   * Part 3, 6 -- Bora
   * Part 4, 5 -- Boyang
-  * Park 7, 8, 9 --Yanchi
+  * Park 7, 8, 9 -- Yanchi
 * Internal Deadline: June 4
 
 ### Action Items
