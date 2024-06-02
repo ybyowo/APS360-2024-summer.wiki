@@ -3,3 +3,6 @@
 ## May 30 - Project Proposal Meeting
 ### Attendee: Bora, Boyang, Erin, Yanchi
 ### Notes:
+* Automated License Plate Recognition (APLR) Project
+* Task distribution
+* Internal Deadline: June 4
