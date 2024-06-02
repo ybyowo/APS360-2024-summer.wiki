@@ -2,10 +2,10 @@
 
 ## June 02
 ### Attendee
-* Bora
-* Boyang
-* Erin
-* Yanchi
+Bora
+Boyang
+Erin
+Yanchi
 ### Notes
 * Reviewed project proposal draft as a team
 
