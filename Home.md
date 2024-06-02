@@ -1,6 +1,18 @@
-# Welcome to the APS360-2024-summer wiki!# 
+# Welcome to the APS360-2024-summer wiki!#
 
-## May 30 - Project Proposal Meeting
+## June 02
+### Attendee
+* Bora
+* Boyang
+* Erin
+* Yanchi
+### Notes
+* Reviewed project proposal draft as a team
+
+### Action Items
+* Finish project proposal
+
+## May 30
 ### Attendee
 * Bora
 * Boyang
@@ -12,4 +24,4 @@
 * Internal Deadline: June 4
 
 ### Action Items
-* Finish project proposal
+* Project proposal draft
