@@ -8,6 +8,7 @@ Bora, Boyang, Erin, Yanchi
 
 ### Action Items
 * Finish project proposal
+  
 
 ## May 30
 ### Attendee
