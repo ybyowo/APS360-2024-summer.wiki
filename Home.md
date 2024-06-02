@@ -3,7 +3,7 @@
 ## June 02
 ### Attendee
 Bora
-Boyang\\
+Boyang//
 Erin
 Yanchi
 ### Notes
