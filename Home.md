@@ -1,4 +1,4 @@
-# Welcome to the APS360-2024-summer wiki!
+# APS360 Group 63 Wiki
 
 ## June 02
 ### Attendee
