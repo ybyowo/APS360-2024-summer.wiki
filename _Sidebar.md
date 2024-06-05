@@ -1,1 +1,0 @@
-# Research on Base Model of Localization
