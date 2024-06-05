@@ -4,7 +4,6 @@
 Attendee: Bora, Boyang, Erin, Yanchi
 ### Notes
 * Reviewed project proposal LaTex Document 
-### Task:
 #### Bora
 #### Boyang
 * Research on base model of localization
