@@ -8,7 +8,7 @@ Attendee: Bora, Boyang, Erin, Yanchi
 #### Boyang
 * Research on base model of localization
 * Take pictures of license plate in different environment (most in evening)
-> Boyang
+1. Boyang
 #### Erin
 #### Yanch
 
