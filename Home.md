@@ -6,7 +6,7 @@ Attendee: Bora, Boyang, Erin, Yanchi
 > Reviewed project proposal LaTex Document 
 * Bora
 *  Boyang
-1. Research on base model of localization
+1. Research on base model of localization 
 2. Take pictures of license plate in different environment (most in evening)
 * Erin
 *  Yanch
