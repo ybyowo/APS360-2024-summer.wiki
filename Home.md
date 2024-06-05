@@ -5,10 +5,10 @@ Attendee: Bora, Boyang, Erin, Yanchi
 ### Notes
 * Reviewed project proposal LaTex Document 
 ### Task:
-* Bora
-* Boyang
-* Erin
-* Yanchi
+#### Bora
+#### Boyang: Research on base model of localization
+#### Erin
+#### Yanch
 
 ## June 02
 Attendee: Bora, Boyang, Erin, Yanchi
