@@ -5,10 +5,10 @@ Attendee: Bora, Boyang, Erin, Yanchi
 ### Notes
 * Reviewed project proposal draft as a team
 ### Task:
-*Bora
-*Boyang
-*Erin
-*Yanchi
+* Bora
+* Boyang
+* Erin
+* Yanchi
 
 ### Action Items
 * Convert to latex
