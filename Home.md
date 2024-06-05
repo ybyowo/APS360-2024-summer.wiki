@@ -1,5 +1,15 @@
 # APS360 Group 63 Wiki
 
+## June 04
+Attendee: Bora, Boyang, Erin, Yanchi
+### Notes
+* Reviewed project proposal LaTex Document 
+### Task:
+* Bora
+* Boyang
+* Erin
+* Yanchi
+
 ## June 02
 Attendee: Bora, Boyang, Erin, Yanchi
 ### Notes
