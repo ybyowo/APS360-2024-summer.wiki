@@ -3,14 +3,13 @@
 ## June 04
 Attendee: Bora, Boyang, Erin, Yanchi
 ### Notes
-* Reviewed project proposal LaTex Document 
-#### Bora
-#### Boyang
-* Research on base model of localization
-* Take pictures of license plate in different environment (most in evening)
-1. Boyang
-#### Erin
-#### Yanch
+> Reviewed project proposal LaTex Document 
+* Bora
+*  Boyang
+1. Research on base model of localization
+2. Take pictures of license plate in different environment (most in evening)
+* Erin
+*  Yanch
 
 ## June 02
 Attendee: Bora, Boyang, Erin, Yanchi
