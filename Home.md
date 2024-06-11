@@ -7,7 +7,7 @@ Attendee: Bora, Boyang, Erin, Yanchi
 * Bora
 *  Boyang
 1. [Research-on-Base-Model-of-Localization](https://github.com/ybyowo/APS360-2024-summer/wiki/Research-on-Base-Model-of-Localization)
-2. Take pictures of license plate in different environment (most in evening)
+2. [Pictures](https://drive.google.com/drive/folders/1LqzSdv3-bHIqqqcvusAo5Pn7FIwYE-lT?usp=drive_link)
 * Erin
 *  Yanch
 
