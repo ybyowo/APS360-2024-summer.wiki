@@ -1,5 +1,9 @@
 # APS360 Group 63 Wiki
 ## June 11
+###Note
+Ask TA if we can use the pretrained model. 
+Find more dataset and start process images.
+Do more research on Yolo.
 * Bora
 * Boyang
 * Erin
