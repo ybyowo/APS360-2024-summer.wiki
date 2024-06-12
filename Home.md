@@ -10,9 +10,9 @@ Find more dataset and start process (annotate) data.
 Do more research on Yolo.
 
 * Bora
- ## Research other pre-trained models such as SSD and Faster R-CNN.
- ## Figure out custom CNN implementation
- ## Finalize dataset choice 
+ 1. Research other existing models such as SSD and Faster R-CNN.
+ 2. Research custom CNN implementation
+ 3. Finalize dataset choice 
 * Boyang
 * Erin
 * Yanch
