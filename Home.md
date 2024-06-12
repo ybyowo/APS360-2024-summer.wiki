@@ -4,7 +4,7 @@
 
 Ask TA if we can use the pretrained model. 
 
-Find more dataset and start process images.
+Find more dataset and start process (annotate) data.
 
 Do more research on Yolo.
 
