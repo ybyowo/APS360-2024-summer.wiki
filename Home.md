@@ -1,7 +1,7 @@
 # APS360 Group 63 Wiki
 ## June 11
 Attendee: Bora, Boyang, Erin, Yanchi
-###Note
+### Note
 
 Ask TA if we can use the pretrained model. 
 
