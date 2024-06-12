@@ -1,5 +1,9 @@
 # APS360 Group 63 Wiki
-
+## June 11
+* Bora
+* Boyang
+* Erin
+* Yanch
 ## June 04
 Attendee: Bora, Boyang, Erin, Yanchi
 ### Notes
