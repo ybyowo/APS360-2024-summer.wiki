@@ -10,6 +10,9 @@ Find more dataset and start process (annotate) data.
 Do more research on Yolo.
 
 * Bora
+- Research other pre-trained models such as SSD and Faster R-CNN.
+- Figure out custom CNN implementation
+- Finalize dataset choice 
 * Boyang
 * Erin
 * Yanch
@@ -18,6 +21,7 @@ Attendee: Bora, Boyang, Erin, Yanchi
 ### Notes
 > Reviewed project proposal LaTex Document 
 * Bora
+[License Plate Localization ](https://docs.google.com/document/d/1JXmZLvhhdgZ3JsddQa9GPRIaJxeWZYWuVm0QDqzHNvw/edit?usp=sharing)
 *  Boyang
 1. [Research-on-Base-Model-of-Localization](https://github.com/ybyowo/APS360-2024-summer/wiki/Research-on-Base-Model-of-Localization)
 2. [Pictures](https://drive.google.com/drive/folders/1LqzSdv3-bHIqqqcvusAo5Pn7FIwYE-lT?usp=drive_link)
