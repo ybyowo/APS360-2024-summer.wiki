@@ -21,3 +21,4 @@ Notes:
 
 Character/Text Recognition (should be able to handle text with distortions/irregular layout): ([Open source OCR system and their potential models used](https://mmocr.readthedocs.io/en/latest/textrecog_models.html))
 * ASTER (An Attentional Scene Text Recognizer with Flexible Rectification)
+* CRNN (end-to-end trainable, doesn't need character segmentation) 
