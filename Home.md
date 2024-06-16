@@ -16,6 +16,8 @@ Do more research on Yolo.
  3. Finalize dataset choice 
 * Boyang
  1. Play with YOLO, see `research-on-yolo` (clone from `https://github.com/Muhammad-Zeerak-Khan/Automatic-License-Plate-Recognition-using-YOLOv8.git`)
+ 2. Install CUDA components
+ 3. Collect more image
 * Erin
  1. Research other models for character segmentation 
 * Yanchi
