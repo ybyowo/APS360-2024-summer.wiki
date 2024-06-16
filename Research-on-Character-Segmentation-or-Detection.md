@@ -1,4 +1,4 @@
-OCR systems typically split their systems/models into: 
+ALPR (with OCR) systems typically split their systems/models into: 
 1. License plate localization, text/character detection (AND/OR character segmentation), character recognition (up to 3 models) 
 2. License plate localization, detection & recognition (up to 2/3 models) 
 
