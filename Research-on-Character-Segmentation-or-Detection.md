@@ -10,7 +10,7 @@ Character/Text Detection (segmentation techniques can be applied after text dete
 Detection + Recognition Combined: 
 * CRNN (Convolutional Recurrent Neural Network) 
 
-Segmentation Techniques: 
+Segmentation Techniques: ([Paper Analyzing Character Segmentation Strategies](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=506792))
 * Thresholding 
 * Dissection Techniques (Projection, Bounding Box Analysis, Connected Component Analysis) 
 * Contour Detection 
