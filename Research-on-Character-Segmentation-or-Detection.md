@@ -8,6 +8,8 @@ Character/Text Detection (segmentation techniques can be applied after text dete
 * TextBoxes++ (Uses SSD - Single Shot Multibox Detector) 
 * CTPN (Connectionist Text Proposal Network)
 
+Notes: [Comparison of YOLO, SSD, EAST for text detection](https://www.charactell.com/resources/a-comparison-of-deep-learning-models-for-text-detection/), this article claims that YOLOv3 did best for text detection in natural images 
+
 Detection + Recognition Combined: 
 * CRNN (Convolutional Recurrent Neural Network) 
 
