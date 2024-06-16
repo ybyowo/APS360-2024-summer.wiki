@@ -5,7 +5,7 @@ OCR systems typically split their systems/models into:
 Character/Text Detection (segmentation techniques can be applied after text detection): 
 * Mask R-CNN (can be used for both detection and segmentation) 
 * EAST (An Efficient and Accurate Scene Text Detector) 
-* TextBoxes++ (Uses SSD - Single Shot Multibox Detector) ([link](https://arxiv.org/abs/1611.06779))
+* TextBoxes++ (Uses SSD - Single Shot Multibox Detector) ([Textboxes](https://arxiv.org/abs/1611.06779))([textboxes++](https://arxiv.org/abs/1801.02765))
 * CTPN (Connectionist Text Proposal Network)
 * [SegLink](https://arxiv.org/abs/1703.06520) (FCN)
 
