@@ -39,3 +39,4 @@ Resources to look into:
 * [https://github.com/qubvel/segmentation_models?tab=readme-ov-file#models-and-backbones](https://github.com/qubvel/segmentation_models?tab=readme-ov-file#models-and-backbones)
 * [repo that looks into text detection and lists a lot of resources](https://github.com/mvoelk/ssd_detectors)
 * [project using SSD and DPM](https://arxiv.org/pdf/1912.02441)
+* [SSD](https://arxiv.org/abs/1512.02325)
