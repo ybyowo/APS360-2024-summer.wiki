@@ -3,7 +3,7 @@
 Attendee: Bora, Boyang, Erin, Yanchi
 ### Note
 
-Ask TA if we can use the pretrained model. 
+Ask TA if we can use the pretrained model. (Yes we can use)
 
 Find more dataset and start process (annotate) data.
 
