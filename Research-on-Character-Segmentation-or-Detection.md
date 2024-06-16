@@ -32,7 +32,7 @@ Character/Text Recognition (should be able to handle text with distortions/irreg
 
 Conclusion Notes: 
 1. Character detection/segmentation 
-* Other than YOLO, it seems like Mask-RCNN and EAST may be most preferable (both are open-source (to my knowledge) and built on python)
+* Other than YOLO, it seems like Mask-RCNN and EAST may be most preferable (both are open-source (to my knowledge) and implemented on python)
 
 Resources to look into: 
 * [https://arxiv.org/pdf/1507.05717](https://arxiv.org/pdf/1507.05717)
