@@ -5,8 +5,9 @@ OCR systems typically split their systems/models into:
 Character/Text Detection (segmentation techniques can be applied after text detection): 
 * Mask R-CNN (can be used for both detection and segmentation) 
 * EAST (An Efficient and Accurate Scene Text Detector) 
-* TextBoxes++ (Uses SSD - Single Shot Multibox Detector) 
+* TextBoxes++ (Uses SSD - Single Shot Multibox Detector) ([link](https://arxiv.org/abs/1611.06779))
 * CTPN (Connectionist Text Proposal Network)
+* [SegLink](https://arxiv.org/abs/1703.06520) (FCN)
 
 Notes: [Comparison of YOLO, SSD, EAST for text detection](https://www.charactell.com/resources/a-comparison-of-deep-learning-models-for-text-detection/), this article claims that YOLOv3 did best for text detection in natural images 
 
@@ -27,3 +28,10 @@ Character/Text Recognition (should be able to handle text with distortions/irreg
 ![image](https://github.com/ybyowo/APS360-2024-summer/assets/92766077/822430d4-0a8f-4bbb-817b-2d8e604b41ff)
 * CRNN (end-to-end trainable, doesn't need character segmentation) 
 ![image](https://github.com/ybyowo/APS360-2024-summer/assets/92766077/5893815b-e2b2-450c-bbe1-e0c9f891cdb6)
+
+
+Resources to look into: 
+* [https://arxiv.org/pdf/1507.05717](https://arxiv.org/pdf/1507.05717)
+* [https://github.com/qubvel/segmentation_models?tab=readme-ov-file#models-and-backbones](https://github.com/qubvel/segmentation_models?tab=readme-ov-file#models-and-backbones)
+* [repo that looks into text detection and lists a lot of resources](https://github.com/mvoelk/ssd_detectors)
+* 
