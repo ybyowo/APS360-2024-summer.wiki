@@ -2,7 +2,7 @@ OCR systems typically split their systems/models into:
 1. License plate localization, text/character detection (AND/OR character segmentation), character recognition (up to 3 models) 
 2. License plate localization, detection & recognition (up to 2/3 models) 
 
-Character/Text Detection --> can be used directly : 
+Character/Text Detection: 
 * Mask R-CNN (can be used for both detection and segmentation) 
 * EAST (An Efficient and Accurate Scene Text Detector) 
 * TextBoxes++ (Uses SSD - Single Shot Multibox Detector) 
