@@ -3,7 +3,9 @@ OCR systems typically split their systems/models into:
 2. License plate localization, detection & recognition (up to 2 models) 
 
 Character/Text Detection: 
-* fdf
+* Mask R-CNN 
+* EAST (An Efficient and Accurate Scene Text Detector) 
+* TextBoxes++ (Uses SSD - Single Shot Multibox Detector) 
 
 Detection + Recognition Combined: 
 * CRNN (Convolutional Recurrent Neural Network) 
