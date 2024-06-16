@@ -15,6 +15,7 @@ Do more research on Yolo.
  3. Finalize dataset choice 
 * Boyang
 * Erin
+ 1. Research other models for character segmentation 
 * Yanch
 ## June 04
 Attendee: Bora, Boyang, Erin, Yanchi
