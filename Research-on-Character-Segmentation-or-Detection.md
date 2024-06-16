@@ -3,8 +3,8 @@ OCR systems typically split their systems/models into:
 2. License plate localization, detection & recognition (up to 2/3 models) 
 
 Character/Text Detection (segmentation techniques can be applied after text detection): 
-* Mask R-CNN (can be used for both detection and segmentation) 
-* EAST (An Efficient and Accurate Scene Text Detector) 
+* [Mask R-CNN](https://arxiv.org/pdf/1703.06870) (can be used for both detection and segmentation) 
+* [EAST](https://arxiv.org/abs/1704.03155) (An Efficient and Accurate Scene Text Detector) 
 * TextBoxes++ (Uses SSD - Single Shot Multibox Detector) ([Textboxes](https://arxiv.org/abs/1611.06779))([textboxes++](https://arxiv.org/abs/1801.02765))
 * CTPN (Connectionist Text Proposal Network)
 * [SegLink](https://arxiv.org/abs/1703.06520) (FCN)
