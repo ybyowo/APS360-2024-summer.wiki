@@ -10,6 +10,11 @@ Character/Text Detection (segmentation techniques can be applied after text dete
 Detection + Recognition Combined: 
 * CRNN (Convolutional Recurrent Neural Network) 
 
+Segmentation Techniques: 
+* Thresholding 
+* Dissection Techniques (Projection, Bounding Box Analysis, Connected Component Analysis) 
+* Contour Detection 
+
 Notes: 
 * Character segmentation/recognition model doesn't need to be the best performance on the market 
 * since ALPR is a rather simple task in terms of text recognition (text is all printed, not handwritten) 
