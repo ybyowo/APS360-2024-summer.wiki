@@ -15,6 +15,7 @@ Do more research on Yolo.
  2. Research custom CNN implementation
  3. Finalize dataset choice 
 * Boyang
+ 1. Play with YOLO, see `research-on-yolo` (clone from `https://github.com/Muhammad-Zeerak-Khan/Automatic-License-Plate-Recognition-using-YOLOv8.git`)
 * Erin
  1. Research other models for character segmentation 
 * Yanchi
