@@ -16,7 +16,9 @@ Do more research on Yolo.
 * Boyang
 * Erin
  1. Research other models for character segmentation 
-* Yanch
+* Yanchi
+1. Research YOLO for character segmentation
+
 ## June 04
 Attendee: Bora, Boyang, Erin, Yanchi
 ### Notes
@@ -27,8 +29,7 @@ Attendee: Bora, Boyang, Erin, Yanchi
 1. [Research-on-Base-Model-of-Localization](https://github.com/ybyowo/APS360-2024-summer/wiki/Research-on-Base-Model-of-Localization)
 2. [Pictures](https://drive.google.com/drive/folders/1LqzSdv3-bHIqqqcvusAo5Pn7FIwYE-lT?usp=drive_link)
 * Erin
-*  Yanch
-
+* Yanchi
 ## June 02
 Attendee: Bora, Boyang, Erin, Yanchi
 ### Notes
