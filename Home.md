@@ -35,6 +35,7 @@ Attendee: Bora, Boyang, Erin, Yanchi
 * Erin
 [Research on Character Segmentation or Detection](https://github.com/ybyowo/APS360-2024-summer/wiki/Research-on-Character-Segmentation-or-Detection)
 * Yanchi
+[Traditional machine learning approach](http://dangminhthang.com/knowledge-sharing/characters-segmentation-and-recognition-for-vehicle-license-plate/)
 ## June 02
 Attendee: Bora, Boyang, Erin, Yanchi
 ### Notes
