@@ -10,6 +10,7 @@ Find more dataset and start process (annotate) data.
 Do more research on Yolo.
 
 * Bora
+[License Plate Localization Research](https://docs.google.com/document/d/18FcYMABy6tJO5fAp6g4G_bX-dZQu_kEmE8HaKGHbRpk/edit?usp=sharing)
  1. Research other existing models such as SSD and Faster R-CNN.
  2. Research custom CNN implementation
  3. Finalize dataset choice 
