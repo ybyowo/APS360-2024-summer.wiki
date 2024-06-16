@@ -18,3 +18,6 @@ Segmentation Techniques: ([Paper Analyzing Character Segmentation Strategies](ht
 Notes: 
 * Character segmentation/recognition model doesn't need to be the best performance on the market 
 * since ALPR is a rather simple task in terms of text recognition (text is all printed, not handwritten) 
+
+Character/Text Recognition: 
+* ASTER (An Attentional Scene Text Recognizer with Flexible Rectification)
