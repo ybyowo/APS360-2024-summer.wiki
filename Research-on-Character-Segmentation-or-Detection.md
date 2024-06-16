@@ -30,6 +30,10 @@ Character/Text Recognition (should be able to handle text with distortions/irreg
 ![image](https://github.com/ybyowo/APS360-2024-summer/assets/92766077/5893815b-e2b2-450c-bbe1-e0c9f891cdb6)
 
 
+Conclusion Notes: 
+1. Character detection/segmentation 
+* Other than YOLO, it seems like Mask-RCNN and EAST may be most preferable (both are open-source (to my knowledge) and built on python)
+
 Resources to look into: 
 * [https://arxiv.org/pdf/1507.05717](https://arxiv.org/pdf/1507.05717)
 * [https://github.com/qubvel/segmentation_models?tab=readme-ov-file#models-and-backbones](https://github.com/qubvel/segmentation_models?tab=readme-ov-file#models-and-backbones)
