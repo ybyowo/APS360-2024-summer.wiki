@@ -19,5 +19,5 @@ Notes:
 * Character segmentation/recognition model doesn't need to be the best performance on the market 
 * since ALPR is a rather simple task in terms of text recognition (text is all printed, not handwritten) 
 
-Character/Text Recognition (should be able to handle text with distortions/irregular layout): 
+Character/Text Recognition (should be able to handle text with distortions/irregular layout): ([Open source OCR system and their potential models used](https://mmocr.readthedocs.io/en/latest/textrecog_models.html))
 * ASTER (An Attentional Scene Text Recognizer with Flexible Rectification)
