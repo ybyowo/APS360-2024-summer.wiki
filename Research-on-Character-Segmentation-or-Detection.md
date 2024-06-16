@@ -6,6 +6,7 @@ Character/Text Detection (segmentation techniques can be applied after text dete
 * Mask R-CNN (can be used for both detection and segmentation) 
 * EAST (An Efficient and Accurate Scene Text Detector) 
 * TextBoxes++ (Uses SSD - Single Shot Multibox Detector) 
+* CTPN (Connectionist Text Proposal Network)
 
 Detection + Recognition Combined: 
 * CRNN (Convolutional Recurrent Neural Network) 
