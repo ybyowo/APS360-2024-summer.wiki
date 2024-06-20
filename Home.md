@@ -11,7 +11,7 @@ Compile an initial dataset, upload to Drive, and annotate the images, discuss Pr
 * Erin
 1. Research CRNN about character segmentation/detection + recognition, try to implement and train
 * Yanchi
-2. Research dataset 
+1. Research dataset 
 
 ## June 11
 Attendee: Bora, Boyang, Erin, Yanchi
