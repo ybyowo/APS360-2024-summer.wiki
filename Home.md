@@ -1,17 +1,17 @@
 # APS360 Group 63 Wiki
 ## June 20
-Attendee: Bora, Boyang, Erin, Yanchi
+Attendee: Bora, Erin, Yanchi
 ### Note
-Compile an initial dataset, upload to Drive, and annotate the images
+Compile an initial dataset, upload to Drive, and annotate the images, discuss Progress Report 
 * Bora
 1. Attempt annotating the dataset using LabelImg.
 2. Explore the pytorch SSD module, and other pre-trained models
 * Boyang
 
 * Erin
-
+1. Research CRNN about character segmentation/detection + recognition, try to implement and train
 * Yanchi
-
+2. Research dataset 
 
 ## June 11
 Attendee: Bora, Boyang, Erin, Yanchi
