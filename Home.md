@@ -1,4 +1,33 @@
 # APS360 Group 63 Wiki
+
+## August 7
+
+Current Schedule
+
+Aug 5-8: Finalize primary model 
+* Work on custom classifier (Boyang) :white_check_mark: 
+* Work on YOLO for segmentation & dataset (a dataset with bounding boxes and character labels) (Yanchi) :white_check_mark: 
+* Work on Faster-RCNN for localization (Bora) :white_check_mark: 
+* Train all models on new data (Yanchi) 
+* Combine 3 stages (Boyang) 
+* Get metrics (accuracy, confusion matrix, precision, recall, etc.) for primary and baseline
+
+Aug 7-9: Work on finalizing report
+* Test models on new data and get metrics 
+* Finish report
+* Start working on the presentation slideshow (Erin)
+
+Aug 10-11: Finish presentation 
+* Script for presentation
+* Voice recordings 
+* Video/slideshow recording 
+* Edit presentation 
+
+Aug 12-15: Extra time in case there are problems, edit presentation, convert report to LaTex (idea: 2 people edit the presentation, 2 people work on LaTex)
+* Finalize report -- LaTex 
+* During this time, remember to work on individual report!
+* Discuss components in individual report
+
 ## June 20
 Attendee: Bora, Erin, Yanchi
 ### Note
